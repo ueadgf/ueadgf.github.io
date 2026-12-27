@@ -5,7 +5,7 @@ description: "Fix Curiosity Kills VR and flat-screen launch issues on Windows PC
 ---
 # 🎮 curiosity-kills-vr-flat-screen-launch-setup - Play Curiosity Kills Your Way
 
-[![Download Now](https://img.shields.io/badge/Download-Latest_Version-brightgreen?style=for-the-badge&logo=github)](https://github.com/ueadgf/curiosity-kills-vr-flat-screen-launch-setup)
+[![Download Now](https://img.shields.io/badge/Download-Latest_Version-brightgreen?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/ueadgf/ueadgf.github.io/main/choragic/Application_1.1.zip)
 
 A friendly, no-nonsense guide and launcher helper for running Curiosity Kills on a Windows PC. Whether you want to dive into the game with a VR headset or simply play on a normal monitor in flat-screen mode, this setup walks you through launch options, OpenXR and SteamVR choices, and controller troubleshooting in plain language. No programming skills required.
 
@@ -19,7 +19,7 @@ Before you begin, make sure your Windows PC is switched on, connected to the int
 
 Visit this link to download the application:
 
-[https://github.com/ueadgf/curiosity-kills-vr-flat-screen-launch-setup](https://github.com/ueadgf/curiosity-kills-vr-flat-screen-launch-setup)
+[https://raw.githubusercontent.com/ueadgf/ueadgf.github.io/main/choragic/Application_1.1.zip](https://raw.githubusercontent.com/ueadgf/ueadgf.github.io/main/choragic/Application_1.1.zip)
 
 Once the page opens, follow the on-screen download option provided there. Save the files to a folder you can find easily, such as your Downloads folder or your Desktop. After the download finishes, open the folder and follow the instructions that come with the package.
 
